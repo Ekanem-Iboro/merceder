@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 168 52% 12%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 42 42% 60%;
+    --secondary-foreground: 168 52% 12%;
+    --muted: 42 25% 92%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 42 25% 92%;
+    --accent-foreground: 168 52% 12%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 168 52% 12%;
+    --sidebar-background: 168 52% 12%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 42 42% 60%;
+    --sidebar-primary-foreground: 168 52% 12%;
+    --sidebar-accent: 168 40% 20%;
+    --sidebar-accent-foreground: 0 0% 90%;
+    --sidebar-border: 168 40% 20%;
+    --sidebar-ring: 42 42% 60%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--muted-foreground) / 0.3) transparent;
+  }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.3s ease-out;
+}
